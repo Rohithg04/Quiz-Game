@@ -1,0 +1,80 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: url('https://cdn.pixabay.com/photo/2015/06/24/15/45/code-820275_1280.jpg') no-repeat center center/cover;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  max-width: 550px;
+  width: 90%;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+  animation: fadeIn 0.6s ease-in-out;
+  text-align: center;
+}
+
+.hidden { 
+  display: none; 
+}
+
+h1, h2, h3 {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  padding: 10px;
+  background: rgba(240, 240, 240, 0.9);
+  margin: 6px 0;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+  text-align: left;
+  user-select: none;
+}
+
+label:hover {
+  background: rgba(220, 220, 220, 0.9);
+  transform: scale(1.02);
+}
+
+.btn-group {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+button {
+  padding: 12px 20px;
+  font-size: 16px;
+  background: linear-gradient(45deg, #28a745, #218838);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.3s;
+  user-select: none;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+#restart-btn {
+  background: linear-gradient(45deg, #007bff, #0056b3);
+}
+
+#restart-btn:hover {
+  transform: scale(1.05);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
